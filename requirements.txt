@@ -1,0 +1,14 @@
+grpcio
+Pillow
+matplotlib
+numpy
+plotly
+scikit-image
+scikit-learn
+scipy
+tensorboard
+lime
+tensorflow
+opencv-contrib-python
+tqdm
+jupyterlab
